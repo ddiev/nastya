@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat';
+    font-size: 18px;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: rgb(252, 170, 252);
+    padding: 10px;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    background-color: #e5a5e7;
+    border-radius: 50px;
+}
+
+.Nasty {
+    display: inline-block;
+    padding: 20px 35px;
+    border-radius: 50px;
+    margin-left: 15px;
+    white-space: nowrap;
+}
+
+.BMW {
+    display: inline-block;
+    padding: 20px 40px;
+    border-radius: 30px;
+    border-color: rgb(255, 203, 241);
+}
+
+.BMV {
+    display: inline-block;
+    padding: 20px 40px;
+    border-radius: 30px;
+    margin-top: 20px;
+}
+
+.main-dog {
+    width: 50%;
+    max-width: 500px;
+    height: auto;
+}
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.main-cont {
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    max-width: 100%;
+}
+
+.uslugi {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: rgb(214, 168, 196);
+    padding: 20px;
+}
+
+.uslugi-dog {
+    width: 30%;
+    max-width: 300px;
+    height: auto;
+}
+
+.uslugi h2 {
+    font-size: 50px;
+    text-align: center;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+.contacts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.nat {
+    width: 50%;
+    max-width: 300px;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .navigation {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .list {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .Nasty {
+        margin-left: 0;
+    }
+
+    .main {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .main-cont {
+        align-items: center;
+        text-align: center;
+    }
+
+    .main-cont h1 {
+        font-size: 28px;
+    }
+
+    .main-dog {
+        width: 80%;
+    }
+
+    .uslugi {
+        flex-direction: column;
+    }
+
+    .uslugi h2 {
+        font-size: 32px;
+    }
+
+    .uslugi-dog {
+        width: 60%;
+    }
+
+    .nat {
+        width: 70%;
+    }
+}
+
+@media (max-width: 420px) {
+    .main-cont h1 {
+        font-size: 22px;
+    }
+
+    .uslugi h2 {
+        font-size: 26px;
+    }
+}
